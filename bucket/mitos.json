@@ -1,18 +1,18 @@
 {
-    "version": "2026-12-13-975691b14637",
+    "version": "2026-12-15-032cce6f5052",
     "description": "Selection-first modal text editor",
     "homepage": "https://github.com/mitos-editor/mitos",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mitos-editor/mitos/releases/download/nightly-2026-12-13-975691b14637/mitos-nightly-2026-12-13-975691b14637-x86_64-windows.zip",
-            "hash": "59a79a12583634be57d25447b8263b9601807885aa11fbcb6d3f4d68391ef81d",
-            "extract_dir": "mitos-nightly-2026-12-13-975691b14637-x86_64-windows"
+            "url": "https://github.com/mitos-editor/mitos/releases/download/nightly-2026-12-15-032cce6f5052/mitos-nightly-2026-12-15-032cce6f5052-x86_64-windows.zip",
+            "hash": "1937fae1824f4955e2b27298a7fdeafd9da363df6283b2dc771c8f91049d8cc5",
+            "extract_dir": "mitos-nightly-2026-12-15-032cce6f5052-x86_64-windows"
         },
         "arm64": {
-            "url": "https://github.com/mitos-editor/mitos/releases/download/nightly-2026-12-13-975691b14637/mitos-nightly-2026-12-13-975691b14637-aarch64-windows.zip",
-            "hash": "87c32a09cab5ee2e4150f297edb939cec5772e30205294969b7ca752b3e2b067",
-            "extract_dir": "mitos-nightly-2026-12-13-975691b14637-aarch64-windows"
+            "url": "https://github.com/mitos-editor/mitos/releases/download/nightly-2026-12-15-032cce6f5052/mitos-nightly-2026-12-15-032cce6f5052-aarch64-windows.zip",
+            "hash": "b24c9cf584d94f79729da27b0cdba29aae9e64eb92e16a6fe55a4538a5240482",
+            "extract_dir": "mitos-nightly-2026-12-15-032cce6f5052-aarch64-windows"
         }
     },
     "bin": "ms.exe",
